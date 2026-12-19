@@ -1,0 +1,300 @@
+{
+  "geode": "6.1.0",
+  "gd": {
+    "win": "2.2091"
+  },
+  "id": "dev.nebula.menu",
+  "name": "NEBULA Menu",
+  "version": "v0.6.0",
+  "developer": "NEBULA Project",
+  "description": "NEBULA practice and clean-visual toolkit for Geometry Dash: gameplay tools, experimental TPS/FPS controls, macro input replay, profiles, and test-mode safety.",
+  "tags": [
+    "gameplay",
+    "practice",
+    "interface",
+    "utility"
+  ],
+  "settings": {
+    "noclip": {
+      "type": "bool",
+      "name": "Noclip",
+      "description": "Suppresses normal player death handling. Does not disable every level interaction.",
+      "default": false
+    },
+    "speedhack": {
+      "type": "bool",
+      "name": "Speedhack",
+      "description": "Scales the game's scheduler delta while a level is active.",
+      "default": false
+    },
+    "speed-multiplier": {
+      "type": "float",
+      "name": "Speed multiplier",
+      "description": "Speedhack multiplier.",
+      "default": 1.5,
+      "min": 0.25,
+      "max": 3.0,
+      "control": {
+        "slider": true,
+        "slider-step": 0.05,
+        "input": true
+      }
+    },
+    "autoclicker": {
+      "type": "bool",
+      "name": "Auto Clicker",
+      "description": "Automatically sends player 1 jump input at the configured CPS.",
+      "default": false
+    },
+    "autoclick-cps": {
+      "type": "float",
+      "name": "Auto Clicker CPS",
+      "description": "Target click rate, 1–60 clicks per second.",
+      "default": 12.0,
+      "min": 1.0,
+      "max": 60.0,
+      "control": {
+        "slider": true,
+        "slider-step": 1.0,
+        "input": true
+      }
+    },
+    "autoclick-player2": {
+      "type": "bool",
+      "name": "Auto Click Player 2",
+      "description": "Also sends automatic input to player 2 in dual mode.",
+      "default": false
+    },
+    "fps-bypass": {
+      "type": "bool",
+      "name": "FPS Bypass / Custom Frame Limit",
+      "description": "Changes the Cocos animation interval. Actual FPS is still limited by monitor, VSync and system performance.",
+      "default": false
+    },
+    "fps-target": {
+      "type": "float",
+      "name": "FPS Target",
+      "description": "Requested animation rate when FPS Bypass is enabled.",
+      "default": 240.0,
+      "min": 60.0,
+      "max": 360.0,
+      "control": {
+        "slider": true,
+        "slider-step": 10.0,
+        "input": true
+      }
+    },
+    "tps-bypass": {
+      "type": "bool",
+      "name": "TPS Bypass",
+      "description": "Runs level updates in fixed substeps at the selected tick rate. Experimental; can change physics and increase CPU load. Safe Mode marks the attempt as test mode.",
+      "default": false
+    },
+    "tps-target": {
+      "type": "float",
+      "name": "TPS Target",
+      "description": "Target physics update rate for TPS Bypass, 240–1000 ticks per second. Higher values can cause heavy CPU load.",
+      "default": 480.0,
+      "min": 240.0,
+      "max": 1000.0,
+      "control": {
+        "slider": true,
+        "slider-step": 30.0,
+        "input": true
+      }
+    },
+    "frame-stepper": {
+      "type": "bool",
+      "name": "Frame Stepper",
+      "description": "Pauses normal level updates and advances one 1/240-second physics tick per step command.",
+      "default": false
+    },
+    "safe-mode": {
+      "type": "bool",
+      "name": "Safe Mode",
+      "description": "Marks cheat-assisted attempts as test mode to avoid presenting them as legitimate records.",
+      "default": true
+    },
+    "show-hitboxes": {
+      "type": "bool",
+      "name": "Show Hitboxes",
+      "description": "Uses the game's built-in collision debug draw.",
+      "default": false
+    },
+    "hitboxes-on-death": {
+      "type": "bool",
+      "name": "Show Hitboxes on Death",
+      "description": "Keeps collision debug draw visible after player 1 dies.",
+      "default": false
+    },
+    "no-particles": {
+      "type": "bool",
+      "name": "No Particles",
+      "description": "Skips CCParticleSystemQuad drawing. It may hide particles from other mods too.",
+      "default": true
+    },
+    "mute-sfx": {
+      "type": "bool",
+      "name": "Mute Level Sound Effects",
+      "description": "Mutes FMOD one-shot sound effects but leaves level music alone.",
+      "default": true
+    },
+    "mute-death-sound": {
+      "type": "bool",
+      "name": "Mute Death Sound",
+      "description": "Suppresses the common death sound effect.",
+      "default": true
+    },
+    "no-death-effect": {
+      "type": "bool",
+      "name": "No Death Effect",
+      "description": "Suppresses the player death visual effect.",
+      "default": true
+    },
+    "no-camera-shake": {
+      "type": "bool",
+      "name": "No Camera Shake",
+      "description": "Suppresses GJBaseGameLayer camera shake calls.",
+      "default": true
+    },
+    "no-mirror": {
+      "type": "bool",
+      "name": "No Mirror Effect",
+      "description": "Ignores mirror flip requests.",
+      "default": true
+    },
+    "no-glow": {
+      "type": "bool",
+      "name": "No Shine / Glow Effect",
+      "description": "Suppresses GameObject shine effects.",
+      "default": true
+    },
+    "startpos-switcher": {
+      "type": "bool",
+      "name": "StartPos Switcher",
+      "description": "Enables the F2/F3 StartPos controls.",
+      "default": true
+    },
+    "speed-audio": {
+      "type": "bool",
+      "name": "Speedhack Audio Pitch",
+      "description": "Adjusts the global music channel pitch along with speedhack. Off by default to keep level music at normal pitch.",
+      "default": false
+    },
+    "jump-hack": {
+      "type": "bool",
+      "name": "Jump Hack / Infinite Jump",
+      "description": "Allows an extra jump input by forcing the grounded flags before jump input. Marks the attempt as test mode in Safe Mode.",
+      "default": false
+    },
+    "autoclick-hold": {
+      "type": "float",
+      "name": "Auto Clicker Hold Ticks",
+      "description": "How many physics ticks the click remains held (1–8).",
+      "default": 1.0,
+      "min": 1.0,
+      "max": 8.0,
+      "control": {
+        "slider": true,
+        "slider-step": 1.0,
+        "input": true
+      }
+    },
+    "auto-practice": {
+      "type": "bool",
+      "name": "Auto Practice Mode",
+      "description": "Automatically enters Practice Mode when a level finishes loading.",
+      "default": false
+    },
+    "accurate-percent": {
+      "type": "bool",
+      "name": "Accurate Percent",
+      "description": "Shows the precise current progress percentage in the built-in percentage label.",
+      "default": false
+    },
+    "no-transition": {
+      "type": "bool",
+      "name": "Instant Scene Transitions",
+      "description": "Removes fade time from CCTransitionFade scene transitions.",
+      "default": true
+    },
+    "hide-attempts": {
+      "type": "bool",
+      "name": "Hide Attempts Label",
+      "description": "Hides the attempts label during gameplay.",
+      "default": false
+    },
+    "keybind-open-menu": {
+      "type": "keybind",
+      "name": "Open NEBULA Menu",
+      "default": "F6",
+      "category": "universal"
+    },
+    "keybind-instant-complete": {
+      "type": "keybind",
+      "name": "Instant Complete",
+      "default": "F1",
+      "category": "gameplay"
+    },
+    "keybind-startpos-prev": {
+      "type": "keybind",
+      "name": "Previous StartPos",
+      "default": "F2",
+      "category": "gameplay"
+    },
+    "keybind-startpos-next": {
+      "type": "keybind",
+      "name": "Next StartPos",
+      "default": "F3",
+      "category": "gameplay"
+    },
+    "keybind-macro-record": {
+      "type": "keybind",
+      "name": "Record / Stop Macro",
+      "default": "F4",
+      "category": "gameplay"
+    },
+    "keybind-macro-play": {
+      "type": "keybind",
+      "name": "Play Last Macro",
+      "default": "F5",
+      "category": "gameplay"
+    },
+    "keybind-noclip": {
+      "type": "keybind",
+      "name": "Toggle Noclip",
+      "default": "F7",
+      "category": "gameplay"
+    },
+    "keybind-speedhack": {
+      "type": "keybind",
+      "name": "Toggle Speedhack",
+      "default": "F8",
+      "category": "gameplay"
+    },
+    "keybind-speed-cycle": {
+      "type": "keybind",
+      "name": "Cycle Speed Multiplier",
+      "default": "F9",
+      "category": "gameplay"
+    },
+    "keybind-hitboxes": {
+      "type": "keybind",
+      "name": "Toggle Hitboxes",
+      "default": "F10",
+      "category": "gameplay"
+    },
+    "keybind-autoclicker": {
+      "type": "keybind",
+      "name": "Toggle Auto Clicker",
+      "default": "F11",
+      "category": "gameplay"
+    },
+    "keybind-frame-stepper": {
+      "type": "keybind",
+      "name": "Enable Frame Stepper / Step One Tick",
+      "default": "F12",
+      "category": "gameplay"
+    }
+  }
+}

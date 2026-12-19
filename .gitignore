@@ -1,0 +1,7 @@
+build/
+cmake-build-*/
+artifacts/
+*.geode
+*.dll
+*.lib
+*.pdb

@@ -1,0 +1,22 @@
+NEBULA COMMERCIAL BINARY LICENSE v1.0
+Copyright (c) 2026 NEBULA Project.
+
+The recipient/maintainer of this NEBULA project is granted permission to use,
+modify, compile, and commercially distribute compiled binaries produced from
+the original NEBULA source code. The recipient may also maintain private or
+public source repositories and distribute modified source copies provided this
+license and the project notices remain included.
+
+This permission applies only to original NEBULA-authored material. It does not
+grant rights to Geometry Dash, RobTop Games, Geode, the Geode SDK, any game
+assets, music, trademarks, or third-party code. Those remain subject to their
+own owners' terms and licenses. Do not describe NEBULA as an official Geometry
+Dash or Geode product.
+
+Commercial distribution is subject to applicable platform rules, the terms of
+Geode and Geometry Dash, third-party licenses, and local law. Do not market
+cheat-assisted runs as legitimate records.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND. THE AUTHORS
+ARE NOT LIABLE FOR LOSS OF DATA, GAME PROGRESS, ACCOUNT ACTIONS, OR OTHER
+DAMAGES ARISING FROM USE OR DISTRIBUTION.
